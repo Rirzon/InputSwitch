@@ -1,0 +1,26 @@
+{
+  "$schema": "https://schemas.elgato.com/streamdeck/plugins/manifest.json",
+  "UUID": "com.rirzon.inputswitch",
+  "Name": "InputSwitch",
+  "Author": "Rirzon",
+  "Description": "Switch monitor inputs using DDC/CI.",
+  "Version": "1.0.0.0",
+  "SDKVersion": 2,
+  "Software": {"MinimumVersion": "7.1"},
+  "OS": [{"Platform": "windows", "MinimumVersion": "10"}],
+  "Nodejs": {"Version": "24"},
+  "CodePath": "plugin.js",
+  "Icon": "assets/plugin",
+  "Category": "InputSwitch",
+  "CategoryIcon": "assets/category",
+  "Actions": [{
+    "UUID": "com.rirzon.inputswitch.switch",
+    "Name": "Switch Input",
+    "Icon": "assets/action",
+    "Tooltip": "Toggle between two monitor inputs or select a specific input.",
+    "Controllers": ["Keypad"],
+    "PropertyInspectorPath": "ui/settings.html",
+    "States": [{"Image": "assets/key", "ShowTitle": true}],
+    "SupportedInMultiActions": true
+  }]
+}

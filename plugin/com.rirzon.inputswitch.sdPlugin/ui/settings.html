@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>InputSwitch Settings</title>
+<link rel="stylesheet" href="settings.css">
+</head>
+<body>
+<main>
+  <div class="row"><label for="display">Monitor</label><select id="display"><option value="primary">Automatic (Primary)</option></select></div>
+  <div class="row"><label for="mode">Mode</label><select id="mode"><option value="toggle">Toggle</option><option value="a">Direct: Input A</option><option value="b">Direct: Input B</option></select></div>
+  <div class="row"><label for="port_a">Input A</label><select id="port_a"></select></div>
+  <div class="row custom" id="custom_a_row" hidden><label for="custom_a">Code A</label><input id="custom_a" placeholder="0x0F" maxlength="6"></div>
+  <div class="row"><label for="port_b">Input B</label><select id="port_b"></select></div>
+  <div class="row custom" id="custom_b_row" hidden><label for="custom_b">Code B</label><input id="custom_b" placeholder="0x11" maxlength="6"></div>
+  <div class="row"><label for="automatic_image">Button image</label><label class="check"><input type="checkbox" id="automatic_image" checked> Show selected input</label></div>
+  <div class="row"><span></span><button id="refresh" type="button">Refresh monitors</button></div>
+  <div id="status" role="status" aria-live="polite">Connecting...</div>
+  <details><summary>Monitor diagnostics</summary><div id="diagnostics">No scan results.</div></details>
+  <p>Automatic follows the current primary display and ignores unreadable devices. DDC/CI must be enabled. A selected display number can change when the display layout changes.</p>
+</main>
+<script src="settings.js"></script>
+</body>
+</html>
